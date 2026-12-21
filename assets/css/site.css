@@ -514,9 +514,16 @@ body:has([vw].enabled) .fsia{right:340px}
 @media (max-width:860px){body:has([vw].enabled) .fsia{display:none}}
 
 /* Selo Oficial HUB Integrare: usar sempre a imagem original, sem mudar cores nem proporções. Válido até 21/12/2028. */
-.footer-selo{display:flex;align-items:center;gap:20px;padding:0 0 20px;margin-bottom:20px;border-bottom:1px solid var(--border-inverse)}
+.footer-selos{display:flex;flex-wrap:wrap;gap:24px 64px;padding:0 0 20px;margin-bottom:20px;border-bottom:1px solid var(--border-inverse)}
+.footer-selo{display:flex;align-items:center;gap:20px}
 .footer-selo img{flex:none;width:104px;height:104px;padding:4px;border-radius:50%;background:#fff}
 .footer-selo a{text-decoration:underline}
 .selo-card{display:flex;flex-direction:row;align-items:center;gap:40px;padding:40px}
-.selo-card img{flex:none;width:180px;height:180px}
-@media (max-width:640px){.selo-card{flex-direction:column;align-items:flex-start;gap:24px;padding:24px}.selo-card img{width:140px;height:140px}}
+.selo-card>img{flex:none;width:180px;height:180px}
+/* Logo oficial da ABES: placa branca para manter as cores originais */
+.logo-placa{flex:none;background:#fff;border-radius:8px;padding:14px 16px}
+.footer-selo .logo-placa img{display:block;width:170px;height:auto;padding:0;border-radius:0}
+.selo-card__logo{flex:none;width:180px}
+.selo-card__logo img{display:block;width:180px;height:auto}
+@media (max-width:640px){.selo-card{flex-direction:column;align-items:flex-start;gap:24px;padding:24px}.selo-card>img{width:140px;height:140px}}
+@media (max-width:440px){.footer-selo .logo-placa{padding:10px}.footer-selo .logo-placa img{width:120px}}
