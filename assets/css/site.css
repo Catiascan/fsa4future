@@ -512,3 +512,11 @@ html.a11y-text-1 main,html.a11y-text-2 main{overflow-x:clip}
 /* 17/10/2026: com a janela do VLibras aberta, a FSiA passa para o lado (no telemóvel esconde-se) para não tapar o avatar */
 body:has([vw].enabled) .fsia{right:340px}
 @media (max-width:860px){body:has([vw].enabled) .fsia{display:none}}
+
+/* Selo Oficial HUB Integrare: usar sempre a imagem original, sem mudar cores nem proporções. Válido até 21/12/2028. */
+.footer-selo{display:flex;align-items:center;gap:20px;padding:0 0 20px;margin-bottom:20px;border-bottom:1px solid var(--border-inverse)}
+.footer-selo img{flex:none;width:104px;height:104px;padding:4px;border-radius:50%;background:#fff}
+.footer-selo a{text-decoration:underline}
+.selo-card{display:flex;flex-direction:row;align-items:center;gap:40px;padding:40px}
+.selo-card img{flex:none;width:180px;height:180px}
+@media (max-width:640px){.selo-card{flex-direction:column;align-items:flex-start;gap:24px;padding:24px}.selo-card img{width:140px;height:140px}}
